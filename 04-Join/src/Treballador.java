@@ -66,8 +66,10 @@ public class Treballador extends Thread {
     public void run() {
         for (edatActual = 0; edatActual < edatFiTreball; edatActual++) {
             if (edatActual >= edatIniciTreball) {
-                cobra();
-                pagaImpostos();
+                for (int i = 0; i < 12; i++) {
+                    cobra();
+                    pagaImpostos();
+                }
             }
         }
     }
