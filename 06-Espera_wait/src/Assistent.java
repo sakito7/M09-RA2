@@ -1,12 +1,10 @@
 import java.util.Random;
 
 public class Assistent extends Thread {
-    private String nom;
     private Esdeveniment esdeveniment;
 
     public Assistent(String nom, Esdeveniment esdeveniment) {
         super(nom);
-        this.nom = nom;
         this.esdeveniment = esdeveniment;
     }
 

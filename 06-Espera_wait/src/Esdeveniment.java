@@ -21,6 +21,7 @@ public class Esdeveniment {
             }
             placesDisponibles-=1;
             assistents.add(assistent);
+            System.out.println(assistent.getName() + " ha fet una reserva. Places disponibles: " + placesDisponibles);
         }
         
     }
@@ -30,7 +31,10 @@ public class Esdeveniment {
             if (assistents.contains(assistent)) {
                 placesDisponibles+=1;
                 assistents.remove(assistent);
+                System.out.println(assistent.getName() + " ha cancel·lat una reserva. Places disponibles: " + placesDisponibles);
                 notifyAll();
+            } else {
+                System.out.println(assistent.getName() + " no ha pogut cancel·lar una reserva inexistent. Places disponibles: " + placesDisponibles);
             }
         }
     }
