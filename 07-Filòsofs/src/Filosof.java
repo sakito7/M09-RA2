@@ -4,7 +4,7 @@ public class Filosof extends Thread {
     private int gana;
 
     public Filosof(String nom) {
-        
+        super(nom);
     }
 
     public void menjar() {
